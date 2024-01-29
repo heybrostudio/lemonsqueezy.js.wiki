@@ -19,7 +19,7 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Setup
 
-- [`lemonSqueezySetup`]() - initialization configuration
+- [`lemonSqueezySetup`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/lemonSqueezySetup) - initialization configuration
 
 ## Users
 
