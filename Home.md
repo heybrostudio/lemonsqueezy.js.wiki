@@ -23,7 +23,7 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Users
 
-- [`getAuthenticatedUser`]() - retrieve the authenticated user
+- [`getAuthenticatedUser`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/getAuthenticatedUser) - retrieve the authenticated user
 
 ## Stores
 
