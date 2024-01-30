@@ -27,8 +27,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Stores
 
-- [`getStore`]() - retrieve a store
-- [`listStores`]() - list all stores
+- [`getStore`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Stores#getstore) - retrieve a store
+- [`listStores`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Stores#listStores) - list all stores
 
 ## Customers
 
