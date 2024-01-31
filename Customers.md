@@ -53,9 +53,9 @@ Update a customer.
 ```ts
 import { type UpdatedCustomer, Type Customer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
 
-const storeId = 123456
+const customerId = 456789
 const customer: UpdatedCustomer = { name: 'newTest', email: 'new-test@example.com', country: 'AG', region: 'SG' }
-const { statusCode, error, data } = await updateCustomer(storeId, customer)
+const { statusCode, error, data } = await updateCustomer(customerId, customer)
 ```
 
 ## Type Declarations
@@ -100,13 +100,47 @@ Archive a customer.
 
 ## Usage
 
+```ts
+import { type Customer, archiveCustomer } from '@heybrostudio/lemonsqueezy.js'
+
+const customerId = 456789
+const { statusCode, error, data } = await archiveCustomer(customerId)
+```
+
+You can also use the `updateCustomer` function:
+
+```ts
+import { type Customer, type UpdatedCustomer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
+
+const customerId = 456789
+const { statusCode, error, data } = await updateCustomer(customerId, { status: 'archived' })
+```
+
 ## Type Declarations
+
+```ts
+/**
+ * Archive a customer.
+ *
+ * @param customerId The customer id.
+ * @returns A customer object.
+ */
+declare function archiveCustomer(customerId: string | number): Promise<FetchResponse<Customer>>
+```
 
 ## Returns
 
+```ts
+{
+  statusCode: number | null
+  error: Error | null
+  data: Customer | null
+}
+```
+
 ## Source
 
-[Source]() ~ [Type]() ~ [Test]()
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/index.ts#L79-L94) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/types.ts#L96) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/customers/index.test.ts#L283-L350)
 
 # getCustomer
 
