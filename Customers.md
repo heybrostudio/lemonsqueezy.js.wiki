@@ -148,13 +148,49 @@ Retrieve a customer.
 
 ## Usage
 
+```ts
+import { type Customer, getCustomer } from '@heybrostudio/lemonsqueezy.js'
+
+const customerId = 456789
+const { statusCode, error, data } = await getCustomer(customerId)
+```
+
+With related resources:
+
+```ts
+import { type Customer, getCustomer } from '@heybrostudio/lemonsqueezy.js'
+
+const customerId = 456789
+const { statusCode, error, data } = await getCustomer(customerId, { include: ['orders'] })
+```
+
 ## Type Declarations
+
+```ts
+/**
+ * Retrieve a customer.
+ *
+ * @param customerId The given customer id.
+ * @param [params] (Optional) Additional parameters.
+ * @param [params.include] (Optional) Related resources.
+ * @returns A customer object.
+ */
+declare function getCustomer(customerId: string | number, params?: GetCustomerParams): Promise<FetchResponse<Customer>>
+```
 
 ## Returns
 
+```ts
+{
+  statusCode: number | null
+  error: Error | null
+  data: Customer | null
+}
+```
+
 ## Source
 
-[Source]() ~ [Type]() ~ [Test]()
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/index.ts#L104-L109) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/types.ts#L96) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/customers/index.test.ts#L369-L517)
 
 # listCustomers
 
