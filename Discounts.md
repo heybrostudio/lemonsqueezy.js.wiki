@@ -153,7 +153,7 @@ With filter:
 ```ts
 import { type ListDiscounts, type ListDiscountsParams, listDiscounts } from '@heybrostudio/lemonsqueezy.js'
 
-const { statusCode, error, data } = await ListDiscounts({ filter: { storeId: 123456 } })
+const { statusCode, error, data } = await listDiscounts({ filter: { storeId: 123456 } })
 ```
 
 With pagination:
@@ -161,7 +161,7 @@ With pagination:
 ```ts
 import { type ListDiscounts, type ListDiscountsParams, listDiscounts } from '@heybrostudio/lemonsqueezy.js'
 
-const { statusCode, error, data } = await ListDiscounts({ page: { number: 1, size: 10 } })
+const { statusCode, error, data } = await listDiscounts({ page: { number: 1, size: 10 } })
 ```
 
 With related resources:
@@ -169,7 +169,7 @@ With related resources:
 ```ts
 import { type ListDiscounts, type ListDiscountsParams, listDiscounts } from '@heybrostudio/lemonsqueezy.js'
 
-const { statusCode, error, data } = await ListDiscounts({ include: ['store'] })
+const { statusCode, error, data } = await listDiscounts({ include: ['store'] })
 ```
 
 ## Type Declarations
