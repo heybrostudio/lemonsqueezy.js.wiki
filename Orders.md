@@ -17,7 +17,7 @@ With related resources:
 import { type GetOrderParams, type Order, getOrder } from '@heybrostudio/lemonsqueezy.js'
 
 const orderId = 234567
-const { statusCode, error, data } = await getOrder(priceId, { include: ['store'] })
+const { statusCode, error, data } = await getOrder(orderId, { include: ['store'] })
 ```
 
 ## Type Declarations

@@ -65,8 +65,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Order Items
 
-- [`getOrderItem`]() - retrieve an order item
-- [`listOrderItems`]() - list all order items
+- [`getOrderItem`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/OrderItems#getOrderItem) - retrieve an order item
+- [`listOrderItems`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/OrderItems#listOrderItems) - list all order items
 
 ## Subscriptions
 
