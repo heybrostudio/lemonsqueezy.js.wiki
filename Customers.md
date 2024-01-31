@@ -50,13 +50,49 @@ Update a customer.
 
 ## Usage
 
+```ts
+import { type UpdatedCustomer, Type Customer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
+
+const storeId = 123456
+const customer: UpdatedCustomer = { name: 'newTest', email: 'new-test@example.com', country: 'AG', region: 'SG' }
+const { statusCode, error, data } = await updateCustomer(storeId, customer)
+```
+
 ## Type Declarations
+
+```ts
+/**
+ * Update a customer.
+ *
+ * @param customerId The customer id.
+ * @param customer The customer information that needs to be updated.
+ * @param customer.name (Optional) The name of the customer.
+ * @param customer.email (Optional) The email of the customer.
+ * @param customer.city (Optional) The city of the customer.
+ * @param customer.region (Optional) The region of the customer.
+ * @param customer.country (Optional) The [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) two-letter country code for the customer (e.g. `US`, `GB`, etc).
+ * @param customer.status (Optional) The email marketing status of the customer. Only one value: `archived`.
+ * @returns A customer object.
+ */
+declare function updateCustomer(
+  customerId: string | number,
+  customer: UpdatedCustomer,
+): Promise<FetchResponse<Customer>>
+```
 
 ## Returns
 
+```ts
+{
+  statusCode: number | null
+  error: Error | null
+  data: Customer | null
+}
+```
+
 ## Source
 
-[Source]() ~ [Type]() ~ [Test]()
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/index.ts#L58-L71) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/types.ts#L95) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/customers/index.test.ts#L117-L281)
 
 # archiveCustomer
 
