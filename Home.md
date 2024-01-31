@@ -40,8 +40,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Products
 
-- [`getProduct`]() - retrieve a product
-- [`listProducts`]() - list all products
+- [`getProduct`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Products#getproduct) - retrieve a product
+- [`listProducts`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Products#listProducts) - list all products
 
 ## Variants
 
