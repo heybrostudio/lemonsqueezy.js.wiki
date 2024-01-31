@@ -51,7 +51,7 @@ Returns a product object.
 
 # listProducts
 
-List all products.
+Returns a paginated list of products.
 
 ## Usage
 

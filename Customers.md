@@ -32,6 +32,8 @@ declare function createCustomer(storeId: number | string, customer: NewCustomer)
 
 ## Returns
 
+Returns a customer object.
+
 ```ts
 {
   statusCode: number | null
@@ -82,6 +84,8 @@ declare function updateCustomer(
 
 ## Returns
 
+Returns a customers object.
+
 ```ts
 {
   statusCode: number | null
@@ -130,6 +134,8 @@ declare function archiveCustomer(customerId: string | number): Promise<FetchResp
 
 ## Returns
 
+Returns a customers object.
+
 ```ts
 {
   statusCode: number | null
@@ -144,7 +150,7 @@ declare function archiveCustomer(customerId: string | number): Promise<FetchResp
 
 # getCustomer
 
-Retrieve a customer.
+Retrieves the customer with the given ID.
 
 ## Usage
 
@@ -180,6 +186,8 @@ declare function getCustomer(customerId: string | number, params?: GetCustomerPa
 
 ## Returns
 
+Returns a customer object.
+
 ```ts
 {
   statusCode: number | null
@@ -194,7 +202,7 @@ declare function getCustomer(customerId: string | number, params?: GetCustomerPa
 
 # listCustomers
 
-List all customers.
+Returns a paginated list of customers.
 
 ## Usage
 
@@ -248,6 +256,8 @@ declare function listCustomers(params?: ListCustomersParams): Promise<FetchRespo
 ```
 
 ## Returns
+
+Returns a paginated list of customer objects ordered by `created_at` (descending).
 
 ```ts
 {
