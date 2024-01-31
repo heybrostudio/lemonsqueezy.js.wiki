@@ -198,10 +198,63 @@ List all customers.
 
 ## Usage
 
+```ts
+import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+```
+
+With filter:
+
+```ts
+import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+
+const { statusCode, error, data } = await listCustomers({ filter: { storeId: 123456 } })
+```
+
+With pagination:
+
+```ts
+import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+
+const { statusCode, error, data } = await listCustomers({ page: { number: 1, size: 10 } })
+```
+
+With related resource:
+
+```ts
+import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+
+const { statusCode, error, data } = await listCustomers({ include: ['store'] })
+```
+
 ## Type Declarations
+
+```ts
+/**
+ * List all customers.
+ *
+ * @param [params] (Optional) Additional parameters.
+ * @param [params.filter] (Optional) Filter parameters.
+ * @param [params.filter.storeId] (Optional) Only return customers belonging to the store with this ID.
+ * @param [params.filter.email] (Optional) Only return customers where the email field is equal to this email address.
+ * @param [params.page] (Optional) Custom paginated queries.
+ * @param [params.page.number] (Optional) The parameter determine which page to retrieve.
+ * @param [params.page.size] (Optional) The parameter to determine how many results to return per page.
+ * @param [params.include] (Optional) Related resources.
+ * @returns A paginated list of customer objects ordered by `created_at` (descending).
+ */
+declare function listCustomers(params?: ListCustomersParams): Promise<FetchResponse<ListCustomers>>
+```
 
 ## Returns
 
+```ts
+{
+  statusCode: number | null
+  error: Error | null
+  data: ListCustomers | null
+}
+```
+
 ## Source
 
-[Source]() ~ [Type]() ~ [Test]()
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/index.ts#L124-L128) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/customers/types.ts#L97) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/customers/index.test.ts#L519-L640)
