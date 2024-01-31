@@ -107,9 +107,9 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## License Keys
 
-- [`updateLicenseKey`]() - update a license key
-- [`getLicenseKey`]() - retrieve a license key
-- [`listLicenseKeys`]() - list all license keys
+- [`updateLicenseKey`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/LicenseKeys#updateLicenseKey) - update a license key
+- [`getLicenseKey`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/LicenseKeys#getLicenseKey) - retrieve a license key
+- [`listLicenseKeys`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/LicenseKeys#listLicenseKeys) - list all license keys
 
 ## License Key Instances
 
