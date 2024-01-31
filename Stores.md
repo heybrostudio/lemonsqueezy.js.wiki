@@ -14,7 +14,7 @@ const { error, data, statusCode } = await getStore(123456)
 With related resources:
 
 ```ts
-import { type Store, getStore } from '@heybrostudio/lemonsqueezy.js'
+import { type Store, type GetStoreParams, getStore } from '@heybrostudio/lemonsqueezy.js'
 
 const storeId = 123456
 const { error, data, statusCode } = await getStore(123456, { include: ['store'] })
@@ -47,7 +47,7 @@ declare function getStore(storeId: number | string, params?: GetStoreParams): Pr
 
 ## Source
 
-[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/index.ts#L12) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/types.ts#L79) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/stores/index.test.ts#L87)
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/81528faaf2cc87136ec0341b0fbe234d6e96625f/src/stores/index.ts#L12-L15) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/81528faaf2cc87136ec0341b0fbe234d6e96625f/src/stores/types.ts#L79) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/81528faaf2cc87136ec0341b0fbe234d6e96625f/test/stores/index.test.ts#L87-L219)
 
 # listStores
 
@@ -64,7 +64,7 @@ const { statusCode, error, data } = await listStores()
 With pagination:
 
 ```ts
-import { type ListStores, listStores } from '@heybrostudio/lemonsqueezy.js'
+import { type ListStores, type ListStoresParams, listStores } from '@heybrostudio/lemonsqueezy.js'
 
 const { statusCode, error, data } = await listStores({ page: { number: 1, size: 10 }})
 ```
@@ -106,4 +106,4 @@ declare function listStores(params?: ListStoresParams): Promise<FetchResponse<Li
 
 ## Source
 
-[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/index.ts#L27) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/types.ts#L80) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/test/stores/index.test.ts#L12)
+[Source](https://github.com/heybrostudio/lemonsqueezy.js/blob/81528faaf2cc87136ec0341b0fbe234d6e96625f/src/stores/index.ts#L27-L29) ~ [Type](https://github.com/heybrostudio/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/types.ts#L80) ~ [Test](https://github.com/heybrostudio/lemonsqueezy.js/blob/81528faaf2cc87136ec0341b0fbe234d6e96625f/test/stores/index.test.ts#L12-L85)
