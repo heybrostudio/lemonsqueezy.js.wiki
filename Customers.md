@@ -51,10 +51,10 @@ Update a customer.
 ## Usage
 
 ```ts
-import { type UpdatedCustomer, Type Customer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
+import { type UpdateCustomer, Type Customer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
 
 const customerId = 456789
-const customer: UpdatedCustomer = { name: 'newTest', email: 'new-test@example.com', country: 'AG', region: 'SG' }
+const customer: UpdateCustomer = { name: 'newTest', email: 'new-test@example.com', country: 'AG', region: 'SG' }
 const { statusCode, error, data } = await updateCustomer(customerId, customer)
 ```
 
@@ -76,7 +76,7 @@ const { statusCode, error, data } = await updateCustomer(customerId, customer)
  */
 declare function updateCustomer(
   customerId: string | number,
-  customer: UpdatedCustomer,
+  customer: UpdateCustomer,
 ): Promise<FetchResponse<Customer>>
 ```
 
@@ -110,7 +110,7 @@ const { statusCode, error, data } = await archiveCustomer(customerId)
 You can also use the `updateCustomer` function:
 
 ```ts
-import { type Customer, type UpdatedCustomer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
+import { type Customer, type UpdateCustomer, updateCustomer } from '@heybrostudio/lemonsqueezy.js'
 
 const customerId = 456789
 const { statusCode, error, data } = await updateCustomer(customerId, { status: 'archived' })
