@@ -45,7 +45,7 @@ Returns a license key instance object.
 {
   statusCode: number | null
   error: Error | null
-  data: Order | null
+  data: LicenseKeyInstance | null
 }
 ```
 ## Source
