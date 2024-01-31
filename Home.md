@@ -32,11 +32,11 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Customers
 
-- [`createCustomer`]() - create a customer 
-- [`updateCustomer`]() - update a customer
-- [`archiveCustomer`]() - archive a customer
-- [`getCustomer`]() - retrieve a customer
-- [`listCustomers`]() - list all customers
+- [`createCustomer`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Customers#createcustomer) - create a customer 
+- [`updateCustomer`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Customers#updateCustomer) - update a customer
+- [`archiveCustomer`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Customers#archiveCustomer) - archive a customer
+- [`getCustomer`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Customers#getCustomer) - retrieve a customer
+- [`listCustomers`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Customers#listCustomers) - list all customers
 
 ## Products
 
