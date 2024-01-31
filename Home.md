@@ -77,8 +77,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Subscription Invoices
 
-- [`getSubscriptionInvoice`]() - retrieve a subscription invoice
-- [`listSubscriptionInvoices`]() - list all subscription invoices
+- [`getSubscriptionInvoice`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionInvoices#getSubscriptionInvoice) - retrieve a subscription invoice
+- [`listSubscriptionInvoices`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionInvoices#listSubscriptionInvoices) - list all subscription invoices
 
 ## Subscription Items
 
