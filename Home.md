@@ -95,10 +95,10 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Discounts
 
-- [`createDiscount`]() - create a discount
-- [`deleteDiscount`]() - delete a discount
-- [`getDiscount`]() - retrieve a discount
-- [`listDiscounts`]() - list all discounts
+- [`createDiscount`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Discounts#createDiscount) - create a discount
+- [`deleteDiscount`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Discounts#deleteDiscount) - delete a discount
+- [`getDiscount`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Discounts#getDiscount) - retrieve a discount
+- [`listDiscounts`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Discounts#listDiscounts) - list all discounts
 
 ## Discount Redemptions
 
