@@ -89,9 +89,9 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Usage Records
 
-- [`createUsageRecord`]() - create a usage record
-- [`getUsageRecord`]() - retrieve a usage record
-- [`listUsageRecords`]() - list all usage records
+- [`createUsageRecord`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/UsageRecords#createUsageRecord) - create a usage record
+- [`getUsageRecord`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/UsageRecords#getUsageRecord) - retrieve a usage record
+- [`listUsageRecords`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/UsageRecords#listUsageRecords) - list all usage records
 
 ## Discounts
 
