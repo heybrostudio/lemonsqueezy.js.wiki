@@ -82,10 +82,10 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Subscription Items
 
-- [`updateSubscriptionItem`]() - update a subscription item
-- [`getSubscriptionItem`]() - retrieve a subscription item
-- [`getSubscriptionItemCurrentUsage`]() - retrieve a subscription item's current usage
-- [`listSubscriptionItems`]() - list all subscription items
+- [`updateSubscriptionItem`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionItems#updateSubscriptionItem) - update a subscription item
+- [`getSubscriptionItem`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionItems#getSubscriptionItem) - retrieve a subscription item
+- [`getSubscriptionItemCurrentUsage`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionItems#getSubscriptionItemCurrentUsage) - retrieve a subscription item's current usage
+- [`listSubscriptionItems`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/SubscriptionItems#listSubscriptionItems) - list all subscription items
 
 ## Usage Records
 
