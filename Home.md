@@ -55,8 +55,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Files
 
-- [`getFile`]() - retrieve a file
-- [`listFiles`]() - list all files
+- [`getFile`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Files#getFile) - retrieve a file
+- [`listFiles`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Files#listFiles) - list all files
 
 ## Orders
 
