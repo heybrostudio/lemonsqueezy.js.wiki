@@ -70,10 +70,10 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Subscriptions
 
-- [`updateSubscription`]() - update a subscription
-- [`cancelSubscription`]() - cancel a Subscription
-- [`getSubscription`]() - retrieve a subscription
-- [`listSubscriptions`]() - list all subscriptions
+- [`updateSubscription`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Subscriptions#updateSubscription) - update a subscription
+- [`cancelSubscription`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Subscriptions#cancelSubscription) - cancel a Subscription
+- [`getSubscription`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Subscriptions#getSubscription) - retrieve a subscription
+- [`listSubscriptions`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Subscriptions#listSubscriptions) - list all subscriptions
 
 ## Subscription Invoices
 
