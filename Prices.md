@@ -8,7 +8,7 @@ Retrieves the price with the given ID.
 import { type Price, getPrice } from '@heybrostudio/lemonsqueezy.js'
 
 const priceId = 234567
-const { statusCode, error, data } = await getVariant(priceId)
+const { statusCode, error, data } = await getPrice(priceId)
 ```
 
 With related resources:
@@ -17,7 +17,7 @@ With related resources:
 import { type GetPriceParams, type Price, getPrice } from '@heybrostudio/lemonsqueezy.js'
 
 const priceId = 234567
-const { statusCode, error, data } = await getVariant(priceId, { include: ['variant'] })
+const { statusCode, error, data } = await getPrice(priceId, { include: ['variant'] })
 ```
 
 ## Type Declarations
