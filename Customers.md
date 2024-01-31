@@ -5,7 +5,7 @@ Create a customer.
 ## Usage
 
 ```ts
-import { type NewCustomer, Type Customer, createCustomer } from '@heybrostudio/lemonsqueezy.js'
+import { type NewCustomer, type Customer, createCustomer } from '@heybrostudio/lemonsqueezy.js'
 
 const storeId = 123456
 const newCustomer: NewCustomer = { name: 'test', email: 'test@example.com' } 
@@ -158,7 +158,7 @@ const { statusCode, error, data } = await getCustomer(customerId)
 With related resources:
 
 ```ts
-import { type Customer, getCustomer } from '@heybrostudio/lemonsqueezy.js'
+import { type Customer, type GetCustomerParams, getCustomer } from '@heybrostudio/lemonsqueezy.js'
 
 const customerId = 456789
 const { statusCode, error, data } = await getCustomer(customerId, { include: ['orders'] })
@@ -200,12 +200,14 @@ List all customers.
 
 ```ts
 import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+
+const { statusCode, error, data } = await listCustomers()
 ```
 
 With filter:
 
 ```ts
-import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+import { type ListCustomers, type ListCustomersParams, listCustomers } from '@heybrostudio/lemonsqueezy.js'
 
 const { statusCode, error, data } = await listCustomers({ filter: { storeId: 123456 } })
 ```
@@ -213,7 +215,7 @@ const { statusCode, error, data } = await listCustomers({ filter: { storeId: 123
 With pagination:
 
 ```ts
-import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+import { type ListCustomers, type ListCustomersParams, listCustomers } from '@heybrostudio/lemonsqueezy.js'
 
 const { statusCode, error, data } = await listCustomers({ page: { number: 1, size: 10 } })
 ```
@@ -221,7 +223,7 @@ const { statusCode, error, data } = await listCustomers({ page: { number: 1, siz
 With related resource:
 
 ```ts
-import { type ListCustomers, listCustomers } from '@heybrostudio/lemonsqueezy.js'
+import { type ListCustomers, type ListCustomersParams, listCustomers } from '@heybrostudio/lemonsqueezy.js'
 
 const { statusCode, error, data } = await listCustomers({ include: ['store'] })
 ```
