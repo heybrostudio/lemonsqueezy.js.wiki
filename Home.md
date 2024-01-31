@@ -124,11 +124,11 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Webhooks
 
-- [`createWebhook`]() - create a webhook
-- [`updateWebhook`]() - update a webhook
-- [`deleteWebhook`]() - delete a webhook
-- [`getWebhook`]() - retrieve a webhook
-- [`listWebhooks`]() - list all webhooks
+- [`createWebhook`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Webhooks#createWebhook) - create a webhook
+- [`updateWebhook`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Webhooks#updateWebhook) - update a webhook
+- [`deleteWebhook`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Webhooks#deleteWebhook) - delete a webhook
+- [`getWebhook`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Webhooks#getWebhook) - retrieve a webhook
+- [`listWebhooks`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Webhooks#listWebhooks) - list all webhooks
 
 ## License API
 
