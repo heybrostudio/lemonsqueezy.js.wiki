@@ -5,7 +5,7 @@ Retrieves the currently authenticated user.
 ## Usage
 
 ```ts
-import { getAuthenticatedUser } from '@heybrostudio/lemonsqueezy.js'
+import { type User, getAuthenticatedUser } from '@heybrostudio/lemonsqueezy.js'
 
 const { error, data, statusCode } = await getAuthenticatedUser()
 ```
