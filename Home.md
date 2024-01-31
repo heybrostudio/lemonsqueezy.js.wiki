@@ -134,6 +134,6 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 > The following three functions do not require the use of an api key.
 
-- [`ActivateLicense`]() - activate a license key
-- [`ValidateLicense`]() - validate a license key
-- [`DeactivateLicense`]() - deactivate a license key
+- [`ActivateLicense`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/License#ActivateLicense) - activate a license key
+- [`ValidateLicense`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/License#ValidateLicense) - validate a license key
+- [`DeactivateLicense`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/License#DeactivateLicense) - deactivate a license key
