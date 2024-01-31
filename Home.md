@@ -118,9 +118,9 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Checkouts
 
-- [`createCheckout`]() - create a checkout
-- [`getCheckout`]() - retrieve a checkout
-- [`listCheckouts`]() - list all checkouts
+- [`createCheckout`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Checkouts#createCheckout) - create a checkout
+- [`getCheckout`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Checkouts#getCheckout) - retrieve a checkout
+- [`listCheckouts`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Checkouts#listCheckouts) - list all checkouts
 
 ## Webhooks
 
