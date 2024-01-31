@@ -50,8 +50,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Prices
 
-- [`getPrice`]() - retrieve a price
-- [`listPrices`]() - list all prices
+- [`getPrice`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Prices#getPrice) - retrieve a price
+- [`listPrices`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Prices#listPrices) - list all prices
 
 ## Files
 
