@@ -45,8 +45,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Variants
 
-- [`getVariant`]() - retrieve a variant
-- [`listVariants`]() - list all variants
+- [`getVariant`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Variants#getVariant) - retrieve a variant
+- [`listVariants`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/Variants#listVariants) - list all variants
 
 ## Prices
 
