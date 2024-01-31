@@ -102,8 +102,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## Discount Redemptions
 
-- [`getDiscountRedemption`]() - retrieve a discount redemption
-- [`listDiscountRedemptions`]() - list all discount redemptions
+- [`getDiscountRedemption`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/DiscountRedemptions#getDiscountRedemption) - retrieve a discount redemption
+- [`listDiscountRedemptions`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/DiscountRedemptions#listDiscountRedemptions) - list all discount redemptions
 
 ## License Keys
 
