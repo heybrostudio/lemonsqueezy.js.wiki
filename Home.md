@@ -113,8 +113,8 @@ Welcome to the **@heybrostudio/lemonsqueezy.js** wiki!
 
 ## License Key Instances
 
-- [`getLicenseKeyInstance`]() - retrieve a license key instance
-- [`listLicenseKeyInstances`]() - list all license key instances
+- [`getLicenseKeyInstance`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/LicenseKeyInstances#getLicenseKeyInstance) - retrieve a license key instance
+- [`listLicenseKeyInstances`](https://github.com/heybrostudio/lemonsqueezy.js/wiki/LicenseKeyInstances#listLicenseKeyInstances) - list all license key instances
 
 ## Checkouts
 
